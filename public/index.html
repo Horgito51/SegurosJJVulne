@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SegurosJJ</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="login-panel" id="loginPanel">
+        <div class="brand-mark">SJJ</div>
+        <h1>SegurosJJ</h1>
+        <p>Gestion de personal y turnos de seguridad</p>
+        <form id="loginForm">
+          <label>Usuario<input id="username" autocomplete="username" required></label>
+          <label>Contrasena<input id="password" type="password" autocomplete="current-password"></label>
+          <button type="submit">Iniciar sesion</button>
+        </form>
+      </section>
+
+      <section class="app hidden" id="appPanel">
+        <header>
+          <div>
+            <h1>Panel SegurosJJ</h1>
+            <p id="sessionInfo"></p>
+          </div>
+          <button class="secondary-btn" id="logoutBtn">Salir</button>
+        </header>
+
+        <nav>
+          <button data-view="trabajadores">Trabajadores</button>
+          <button data-view="turnos">Turnos</button>
+          <button data-view="cumplimiento">Cumplimiento</button>
+          <button data-view="auditoria" class="admin-only">Auditoria</button>
+          <button data-view="usuarios" class="admin-only">Usuarios</button>
+        </nav>
+
+        <section id="content" class="content"></section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
